@@ -85,3 +85,17 @@ Links are the horizontally aligned boxes. They should represent the most frequen
 
 `icon`: The icon that is displayed within the link.
 
+
+## Publishing your changes
+
+Please push your changes to your own fork first
+
+`git push origin master`
+
+Then make a [Pull Request](https://help.github.com/articles/using-pull-requests/) using the GitHub interface.
+
+
+Thank you for using [Cliqz](https://cliqz.com) :). 
+
+P.S: We really crave every form of feedback. If you have a problem (related or not to the smart cliqz), or if there is one feature that you particularly like and would like us to work more on, [please let us know](https://cliqz.com/support). We'd love to hear what you think and we're working every day towards making internet navigation a more enjoyable experience than ever, while respecting your privacy.
+ 
