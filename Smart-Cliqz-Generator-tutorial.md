@@ -27,8 +27,11 @@ For the moment we provide only an interface to generate Generic Smart Cliqz snip
 ### Step 2: Clone your copy of this repository into your machine from a terminal (command line)
 
 - Using https (You will be asked for your username and password)
+
 `git clone https://github.com/<your-username>/smart-cliqz.git`
+
 - Using ssh (You will need [ssh keys](https://help.github.com/articles/generating-ssh-keys/)
+
 `git clone git@github.com:cliqz/smart-cliqz.git`
 
 ### Step 3: Upload this file into your Smart Cliqz Generator interface
@@ -36,5 +39,49 @@ For the moment we provide only an interface to generate Generic Smart Cliqz snip
 - Navigate to the folder where you cloned this repository
 - Chose the file 'data/EntityGeneric/mapping.json'
 
+![](https://github.com/cliqz/smart-cliqz/blob/master/img/sc-empty.png)
+
 ### Step 4: The fun part :)
-You should see a list of all Generic Smart Cliqz loaded into the table on the left. You can search through them. If you want to edit one, click on the 
+You should see a list of all Generic Smart Cliqz loaded into the table on the left. You can search through them. If you want to edit one, click on the "Edit" button next to it. If you want to create a new one, click on the "New Snippet" button. Clicking on the Save button will save your changes, and as you edit the JSON file that defines a generic Smart Cliqz, you can see your changes in the preview box below
+
+![](https://github.com/cliqz/smart-cliqz/blob/master/img/sc-edit.png)
+
+
+#### Understanding the structure of the JSON object
+
+Each generic smart cliqz should have the following keys:
+
+`url`: The homepage of this domain (Users will land here if they click on the title of the result
+
+`data`: Object that must contain the fields below
+
+`data.name`: The title of this Smart Cliqz
+
+`data.template`: Do not change, should always be `entity-generic`
+
+`data.icon`: The icon that is displayed right next to the title
+
+`data.actions`: Array of objects of type `Action` (see below)
+
+`data.links`: Array of objects of type `Link` (see below)
+
+#### Actions
+Actions are the buttons that are listed horizontally on the left of the smart cliqz. They should represent main activities that users might want to do within that domain (e.g: Login, Go to My account, Buy tickets, etc). They should contain the fields:
+
+`url`: The url the user is led to if they click on this action
+
+`title`: The displayed name of the action
+
+`color`: __deprecated__ (leave empty)
+
+
+#### Links
+
+Links are the horizontally aligned boxes. They should represent the most frequent pages within that website (e.g: Tickets, News, etc) . Each link should have the following fields:
+
+`url`: The url the user is led to if they click on this link
+
+`title`: The displayed name of the link
+
+`icon`: The icon that is displayed within the link.
+
