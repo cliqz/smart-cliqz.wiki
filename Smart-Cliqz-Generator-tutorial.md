@@ -30,7 +30,7 @@ For the moment we provide only an interface to generate Generic Smart Cliqz snip
 
 `git clone https://github.com/<your-username>/smart-cliqz.git`
 
-- Using ssh (You will need [ssh keys](https://help.github.com/articles/generating-ssh-keys/)
+- Using ssh (You will need [ssh keys](https://help.github.com/articles/generating-ssh-keys/))
 
 `git clone git@github.com:<your-username>/smart-cliqz.git`
 
