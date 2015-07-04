@@ -32,7 +32,7 @@ For the moment we provide only an interface to generate Generic Smart Cliqz snip
 
 - Using ssh (You will need [ssh keys](https://help.github.com/articles/generating-ssh-keys/)
 
-`git clone git@github.com:cliqz/smart-cliqz.git`
+`git clone git@github.com:<your-username>/smart-cliqz.git`
 
 ### Step 3: Upload this file into your Smart Cliqz Generator interface
 - Click on the "Browse" button
