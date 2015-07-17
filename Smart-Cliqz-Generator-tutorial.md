@@ -16,7 +16,7 @@ Some example for Direct Answers Smart Cliqzes:
 ![](https://github.com/cliqz/smart-cliqz/blob/master/img/video.png)
 
 
-Expample of a navigational smart CLiqz:
+Expample of a Navigational Smart CLiqz:
 - amazon.de
 ![](https://github.com/cliqz/smart-cliqz/blob/master/img/generic.png)
 
