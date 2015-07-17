@@ -2,12 +2,10 @@ This page will show you how to use the [Cliqz](https://cliqz.com/) "Smart Cliqz 
 
 ## What is a Smart Cliqz?
 
-A Smart Cliqz is a content-rich snippet that either displays instant information as you type or provides users with fast ways to navigate within a website before even landing there by providing the most frequent deeplinks. 
+A Smart Cliqz is a content-rich snippet that either displays instant information as you type (Direct Answer Smart Cliqz) or provides users with fast ways to navigate within a website before even landing there by providing the most frequent deeplinks (Navigational Smart Cliqz). 
 
-There are several types of Smart Cliqz. For example:
+Some example for Direct Answers Smart Cliqzes:
 
-- Generic
-![](https://github.com/cliqz/smart-cliqz/blob/master/img/generic.png)
 - Currency Conversion
 ![](https://github.com/cliqz/smart-cliqz/blob/master/img/currency.png)
 - Weather
@@ -18,9 +16,14 @@ There are several types of Smart Cliqz. For example:
 ![](https://github.com/cliqz/smart-cliqz/blob/master/img/video.png)
 
 
+Expample of a navigational smart CLiqz:
+- amazon.de
+![](https://github.com/cliqz/smart-cliqz/blob/master/img/generic.png)
+
+
 ## How can I create a Smart Cliqz?
 
-For the moment we provide only an interface to generate Generic Smart Cliqz snippets (which are the most simple type), but we plan to open-source more types in the future. 
+For the moment we provide only an interface to generate  Navigational Smart Cliqzes (which are the most simple type), but we plan to open-source more types in the future. 
 
 ### Step 1: [Fork](https://help.github.com/articles/fork-a-repo/#fork-an-example-repository) this repository into your account using the GitHub interface.
 
@@ -42,14 +45,14 @@ For the moment we provide only an interface to generate Generic Smart Cliqz snip
 ![](https://github.com/cliqz/smart-cliqz/blob/master/img/sc-empty.png)
 
 ### Step 4: The fun part :)
-You should see a list of all Generic Smart Cliqz loaded into the table on the left. You can search through them. If you want to edit one, click on the "Edit" button next to it. If you want to create a new one, click on the "New Snippet" button. Clicking on the Save button will save your changes, and as you edit the JSON file that defines a generic Smart Cliqz, you can see your changes in the preview box below
+You should see a list of all Navigational Smart Cliqz loaded into the table on the left. You can search through them. If you want to edit one, click on the "Edit" button next to it. If you want to create a new one, click on the "New Snippet" button. Clicking on the Save button will save your changes, and as you edit the JSON file that defines a Navigational Smart Cliqz, you can see your changes in the preview box below
 
 ![](https://github.com/cliqz/smart-cliqz/blob/master/img/sc-edit.png)
 
 
 #### Understanding the structure of the JSON object
 
-Each generic smart cliqz should have the following keys:
+Each Navigational Smart Cliqz should have the following keys:
 
 `url`: The homepage of this domain (Users will land here if they click on the title of the result
 
